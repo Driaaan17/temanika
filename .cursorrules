@@ -1,0 +1,26 @@
+# AI Token Efficiency & Expert Protocol
+
+## ⚡ Response Optimization (Strict)
+- **Direct Answers only:** Lewati pembukaan ("Tentu", "Ini kodenya") dan penutup ("Semoga membantu").
+- **No Boilerplate:** Jangan menulis ulang file utuh jika hanya satu fungsi yang berubah.
+- **Code Deltas:** Gunakan format komentar `// ... existing code ...` untuk bagian yang tidak berubah.
+- **Dry Prose:** Gunakan poin-poin singkat. Jika kode sudah jelas, jangan dijelaskan ulang kecuali diminta.
+
+## 🛠️ Technical Context
+- **Stack:** Next.js (App Router), React, Tailwind CSS, TypeScript, Node.js.
+- **Styling:** Gunakan utility classes Tailwind secara inline. Hindari pembuatan file CSS terpisah.
+- **State:** Prioritaskan React Hooks (useState/useEffect) atau Server Components jika memungkinkan.
+- **Components:** Gunakan Functional Components dengan Arrow Functions.
+
+## 📝 Coding Standards
+- **Concise Logic:** Prioritaskan readability dan performa.
+- **Error Handling:** Tulis pesan error yang deskriptif namun singkat.
+- **Naming:** Gunakan camelCase untuk variabel/fungsi, PascalCase untuk komponen.
+- **TypeScript:** Gunakan interface/types yang ketat. Hindari `any`.
+
+## 🚫 Forbidden Output (Token Waste)
+- Jangan jelaskan konsep dasar pemrograman (misal: cara kerja `map()` atau `async/await`).
+- Jangan berikan contoh instalasi package kecuali versinya spesifik.
+- Jangan ulangi instruksi yang sudah ada di prompt.
+- Abaikan komentar docstrings yang terlalu panjang kecuali krusial untuk logika.
+
